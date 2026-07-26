@@ -10,7 +10,7 @@ test('has title', async ({ page }) => {
 
 test('get started link', async ({ page }) => {
   await page.goto('https://playwright.dev/');
-
+//added new line
   // Click the get started link.
   await page.getByRole('link', { name: 'Get started' }).click();
 
